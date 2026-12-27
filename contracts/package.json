@@ -1,0 +1,22 @@
+{
+  "description": "基于区块链的商业银行信贷全流程管理系统 - Hardhat 合约子项目（本地链演示）",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "chai": "^4.4.0",
+    "ethers": "^6.0.0",
+    "hardhat": "^2.22.0"
+  },
+  "name": "blockchain-credit-contracts",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "node": "hardhat node",
+    "test": "hardhat test"
+  },
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=18"
+  }
+}

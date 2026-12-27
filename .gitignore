@@ -1,0 +1,30 @@
+# 依赖与虚拟环境
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# 环境变量与密钥（只提交 .env.example）
+.env
+*.env
+!.env.example
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# 构建产物
+dist/
+build/
+
+# Hardhat
+cache/
+artifacts/
+deployments/local.json
+
+# 日志与系统文件
+*.log
+.DS_Store
+
+.pytest_cache/
